@@ -1,0 +1,240 @@
+# Quick Reference Guide
+
+## Files Summary
+
+| File Name | Purpose | When to Use |
+|-----------|---------|------------|
+| `main.py` | Run complete pipeline | Daily analysis |
+| `_01_data_loader.py` | Load Excel data | Data preparation |
+| `_02_graph_construction.py` | Build graph | Graph initialization |
+| `_03_structural_analysis.py` | Analyze topology | Structure study |
+| `_04_centrality_analysis.py` | Calculate metrics | Node importance |
+| `_05_vulnerability_analysis.py` | Attack simulation | Resilience study |
+| `_06_benchmarking.py` | Performance comparison | Policy decisions |
+| `_07_visualization.py` | Generate plots | Results communication |
+| `requirements.txt` | Dependencies | Installation |
+
+## Quick Command Reference
+
+```bash
+# Complete analysis
+python main.py
+
+# Test installation
+python -c "import networkx; print('OK')"
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run in virtual environment
+python -m venv venv
+source venv/bin/activate  # macOS/Linux
+venv\Scripts\activate      # Windows
+```
+
+## Key Metrics Explained
+
+| Metric | Formula | Interpretation | Use Case |
+|--------|---------|----------------|----------|
+| **Degree** | k_i / (N-1) | Direct connections | Hub identification |
+| **Betweenness** | Paths through node | Structural criticality | Vulnerability |
+| **PageRank** | Recursive importance | Flow influence | Performance |
+| **Clustering** | Triangles / paths | Local density | Community strength |
+| **Efficiency** | 1/avg(distances) | Network compactness | Routing speed |
+| **MCSA** | Largest component size | Network integrity | Robustness |
+
+## Expected Results
+
+| Network Property | Expected Value | Interpretation |
+|-----------------|-----------------|-----------------|
+| Scale-Free (γ) | 2-3 | Hub-dependent structure |
+| Small-World (σ) | > 1 | Efficient + clustered |
+| Betweenness Attack MCSA | 0.15-0.35 | Highly vulnerable |
+| PageRank Correlation | > 0.6 | Good predictor |
+| Modularity | > 0.3 | Strong communities |
+
+## Interpretation Quick Lookup
+
+**Network Classification:**
+- Scale-Free + Small-World + Hub-dependent → Vulnerable but efficient
+- Random structure → Resilient but inefficient
+
+**Airport Classification:**
+- High PageRank + High Volume → Healthy hub (maintain)
+- High PageRank + Low Volume → Growth opportunity (invest)
+- Low PageRank + High Volume → Congested (expand)
+- High Betweenness + Low Volume → Critical bridge (harden)
+
+**Attack Vulnerability:**
+- BA damage << RA damage → Resilient (random)
+- BA damage >> RA damage → Vulnerable (scale-free)
+
+## Typical Analysis Timeline
+
+| Phase | Time | Output |
+|-------|------|--------|
+| Step 1: Data Load | <1 min | Summary statistics |
+| Step 2: Graph Build | 1-2 min | Graph object |
+| Step 3: Structure | 2-3 min | Topology report |
+| Step 4: Centrality | 3-5 min | Metric rankings |
+| Step 5: Vulnerability | 5-10 min | Attack curves |
+| Step 6: Benchmarking | 2-3 min | Performance outliers |
+| Step 7: Visualization | 3-5 min | 5 plots |
+| **Total** | **15-30 min** | Complete analysis |
+
+## Output Files Reference
+
+```
+data/processed_data/
+├── network_edges.csv
+│   └── Edge list with weights, airlines, frequency, volume
+├── network_nodes.csv
+│   └── Node properties, degrees, airport codes
+└── centrality_metrics.csv
+    └── All centrality scores for each node
+
+data/results/
+├── community_detection.csv
+│   └── Community assignments
+├── vulnerability_analysis.csv
+│   └── Attack scenario results (MCSA, efficiency)
+└── benchmarking_results.csv
+    └── Classifications and efficiency indices
+
+results/visualizations/
+├── network_graph.png
+│   └── Full network with node coloring
+├── degree_distribution.png
+│   └── Log-log plot for scale-free test
+├── centrality_comparison.png
+│   └── Top nodes by 4 metrics
+├── vulnerability_curves.png
+│   └── Fragmentation vs nodes removed
+└── benchmarking_scatter.png
+    └── PageRank vs Volume with classifications
+```
+
+## Common Tasks
+
+### Task 1: Identify Critical Airports
+
+```python
+# View top airports by different metrics
+df = pd.read_csv('data/processed_data/centrality_metrics.csv')
+
+# By PageRank (operational importance)
+print(df.nlargest(10, 'pagerank')[['iata_code', 'pagerank']])
+
+# By Betweenness (structural criticality)
+print(df.nlargest(10, 'betweenness_centrality')[['iata_code', 'betweenness_centrality']])
+```
+
+### Task 2: Find Growth Opportunities
+
+```python
+bench_df = pd.read_csv('data/results/benchmarking_results.csv')
+
+# High structure, low function
+opportunities = bench_df[(bench_df['classification'] == 'Growth Opportunity')]
+print(opportunities[['iata_code', 'pagerank', 'passenger_volume']])
+```
+
+### Task 3: Assess Resilience
+
+```python
+vuln_df = pd.read_csv('data/results/vulnerability_analysis.csv')
+
+# Find MCSA at 50% node removal
+final_results = vuln_df[vuln_df['num_removed'] >= len(vuln_df)/2]
+for attack_type in ['RANDOM', 'DEGREE', 'BETWEENNESS']:
+    subset = final_results[final_results['attack_type'] == attack_type]
+    print(f"{attack_type}: MCSA = {subset['mcsa_ratio'].iloc[-1]:.3f}")
+```
+
+### Task 4: Analyze Communities
+
+```python
+comm_df = pd.read_csv('data/results/community_detection.csv')
+
+# Group by community
+for comm_id in comm_df['community_id'].unique():
+    airports_in_comm = comm_df[comm_df['community_id'] == comm_id]['iata_code'].tolist()
+    print(f"Community {comm_id}: {airports_in_comm}")
+```
+
+## Customization Snippets
+
+### Use Different Weight Metric
+
+```python
+# In _02_graph_construction.py, line ~50:
+# Change from:
+G = builder.create_weighted_directed_graph(weight_by='num_airlines')
+# To:
+G = builder.create_weighted_directed_graph(weight_by='frequency')
+```
+
+### Analyze Subset of Network
+
+```python
+# In any analysis step:
+import random
+sample_nodes = random.sample(list(G.nodes()), 50)  # 50 random airports
+G_subset = G.subgraph(sample_nodes)
+analyzer = StructuralAnalyzer(G_subset)
+```
+
+### Change Attack Fraction
+
+```python
+# In _05_vulnerability_analysis.py:
+# From:
+analyzer.simulate_betweenness_attack(attack_fraction=0.5, steps=10)
+# To (remove 80%):
+analyzer.simulate_betweenness_attack(attack_fraction=0.8, steps=16)
+```
+
+## Troubleshooting One-Liners
+
+```python
+# Check data format
+import pandas as pd
+df = pd.read_excel('data/airports.xlsx', sheet_name=0)
+print(df.info())  # Shows columns and types
+
+# Verify graph connectivity
+import networkx as nx
+print(nx.is_strongly_connected(G))  # Is everything reachable?
+print(nx.number_connected_components(G.to_undirected()))  # How many components?
+
+# Check for data issues
+print(airports_df[airports_df.isnull().any(axis=1)])  # Rows with NaN
+print(routes_df[routes_df['passenger_volume'] < 0])  # Invalid values
+
+# View memory usage
+import sys
+print(sys.getsizeof(G))  # Graph size in bytes
+```
+
+## Performance Tips
+
+| Optimization | Effect | When |
+|-------------|--------|------|
+| Reduce visualization | 50% faster | >500 airports |
+| Use subgraph sampling | 80% faster | >2000 airports |
+| Cache centrality results | 90% faster | Repeated analyses |
+| Disable verbose output | 10% faster | Batch processing |
+
+---
+
+## Key Takeaways
+
+1. **Graph != Reality**: Network structure ≠ passenger flow (validate with data)
+2. **Hub Vulnerability**: Scale-free networks efficient but fragile
+3. **Dual Importance**: Use Betweenness for resilience, PageRank for operations
+4. **Outliers Matter**: Biggest opportunities in mismatched structure-function
+5. **Community Matters**: Can't understand nodes without communities
+
+---
+
+**For complete documentation, see IMPLEMENTATION-GUIDE.md**

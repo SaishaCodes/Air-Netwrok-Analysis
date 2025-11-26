@@ -1,0 +1,145 @@
+airport_id,iata_code,airport_name,city,latitude,longitude,degree
+1,BLR,Bengaluru Kempegowda International Airport,Bangalore,13.198889,77.705559,76
+2,BOM,Mumbai Chhatrapati Shivaji International Airport,Mumbai,19.08868,72.867912,69
+3,CCU,Kolkata Subhas Chandra Bose International Airport,Kolkata,22.65473,88.446716,51
+4,COK,Cochin International Airport,Kochi,10.151124,76.401924,15
+5,DEL,Delhi Indira Gandhi International Airport,Delhi,28.5665,77.103081,81
+6,GAU,Guwahati International Airport,Guwahati,26.106091,91.58593,26
+7,GOI,Goa Dabolim Airport,Goa,15.380789,73.832108,25
+8,GOX,Goa Manohar International Airport,Goa (Mopa),15.744402,73.860626,23
+9,HDO,Ghaziabad Hindon Airport,Hindon,28.707708,77.359734,11
+10,HYD,Hyderabad Rajiv Gandhi International Airport,Hyderabad,17.23,78.431946,71
+11,NMI,Navi Mumbai International Airport,Navi Mumbai,18.993505,73.064575,0
+12,PNQ,Pune Airport,Pune,18.582109,73.919693,37
+13,AMD,Ahmedabad International Airport,Ahmedabad,23.07724,72.634651,44
+14,MAA,Chennai International Airport,Chennai,12.99441,80.180511,43
+15,BBI,Bhubaneswar Biju Patnaik International Airport,Bhubneshwar,20.247379,85.815552,30
+16,CJB,Coimbatore International Airport,Coimbatore,11.03003,77.043381,7
+17,IDR,Indore Devi Ahilyabai Holkar Airport,Indore,22.721781,75.801079,24
+18,IXC,Chandigarh Airport,Chandigarh,30.67346,76.788544,19
+19,IXR,Ranchi Birsa Munda Airport,Ranchi,23.314251,85.321671,10
+20,JAI,Jaipur Airport,Jaipur,26.82419,75.812157,29
+21,NAG,Nagpur Dr. Babasaheb Ambedkar International Airport,Nagpur,21.09219,79.04718,15
+22,PAT,Patna Jay Prakash Narayan International Airport,Patna,25.591311,85.08799,15
+23,RPR,Raipur Swami Vivekananda Airport,Raipur,21.180401,81.738747,19
+24,STV,Surat International Airport,Surat,21.114059,72.741791,11
+25,TRV,Thiruvananthapuram International Airport,Trivandrum,8.48174,76.920395,8
+26,VTZ,Visakhapatnam Airport,Vizag,17.721161,83.22448,12
+27,ATQ,Amritsar International Airport,Amritsar,31.709591,74.797256,12
+28,BHO,Bhopal Raja Bhoj Airport,Bhopal,23.28746,77.337372,13
+29,LKO,Lucknow Chaudhary Charan Singh Airport,Lucknow,26.76059,80.889328,23
+30,CCJ,Kozhikode Calicut International Airport,Kozhikode,11.13785,75.950905,8
+31,IXE,Mangaluru International Airport,Mangalore,12.955112,74.887695,6
+32,AGR,Agra Airport,Agra,27.15583,77.960892,4
+33,AGX,Agatti Airport,Agatti,10.82365,72.176041,4
+34,AHA,Ambikapur Maa Mahamaya Airport,Ambikapur,22.991812,83.194374,2
+35,AIP,Adampur Airport,Adampur,31.433056,75.760559,1
+36,AJL,Aizawl Lengpui Airport,Aizawl,23.838442,92.620361,5
+37,AVR,Amravati Airport,Amravati,20.814203,77.721405,1
+38,AYJ,Ayodhya Airport,Ayodhya,26.751339,82.15538,6
+39,AZH,Azamgarh Airport,Azamgarh,26.155241,83.117126,0
+40,BDQ,Vadodara Airport,Vadodara,22.336161,73.22628,8
+41,BEK,Bareilly Airport,Bareilly,28.422232,79.450691,2
+42,BHJ,Bhuj Airport,Bhuj,23.287821,69.670143,5
+43,BHU,Bhavnagar Airport,Bhavnagar,21.752199,72.185181,2
+44,BKB,Bikaner Nal Airport,Bikaner,28.070601,73.207199,2
+45,BPM,Begumpet Airport,Hyderabad,17.453157,78.470413,0
+46,BUP,Bathinda Airport,Bathinda,30.2701,74.755798,1
+47,CDP,Kadapa Cuddapah Airport,Cuddapah,14.512493,78.771278,3
+48,CNN,Kannur International Airport,Kannur,11.918396,75.547485,7
+49,COH,Cooch Behar Airport,Cooch Behar,26.3305,89.467201,1
+50,CWK,Chitrakoot Airport,Chitrakoot,25.166119,80.935059,0
+51,DBR,Darbhanga Airport,Darbhanga,26.194721,85.917503,5
+52,DED,Dehradun Jolly Grant Airport,Dehradun,30.18968,78.180252,12
+53,DGH,Deoghar Airport,Deogarh,24.446871,86.706619,5
+54,DHM,Dharamsala Gaggal Kangra Airport,Dharamsala,32.165001,76.263,5
+55,DIB,Dibrugarh Airport,Dibrugarh,27.48385,95.016922,7
+56,DIU,Diu Airport,Diu,20.716667,70.916664,6
+57,DMU,Dimapur Airport,Dimapur,25.879816,93.772865,4
+58,DPP,Datia Airport,Datia,25.654499,78.50695,2
+59,GAY,Gaya Airport,Gaya,24.744301,84.951172,2
+60,GBI,Gulbarga Kalaburagi Airport,Gulbarga,17.307777,76.958054,1
+61,GDB,Gondia Airport,Gondia,21.524944,80.288483,2
+62,GOP,Gorakhpur Airport,Gorakhpur,26.739445,83.449448,5
+63,GWL,Gwalior Airport,Gwalior,26.293329,78.227753,4
+64,HBX,Hubli Airport,Hubli,15.361049,75.084618,5
+65,HGI,Itanagar Donyi Polo Airport,Hollongi,26.968227,93.643433,4
+66,HJR,Khajuraho Airport,Khajuraho,24.81719,79.918587,1
+67,HRH,Aligarh Airport,Aligarh,27.861685,78.144745,0
+68,HSR,Rajkot Hirasar Airport,Rajkot,22.376785,71.037094,8
+69,HSS,Hisar Maharaja Agrasen International Airport,Hisar,29.190376,75.733826,5
+70,IMF,Imphal Airport,Imphal,24.759951,93.89669,9
+71,ISK,Nashik Ozar Airport,Nashik,20.119444,73.913612,6
+72,IXA,Agartala Airport,Agartala,23.886971,91.240448,7
+73,IXB,Siliguri Bagdogra Airport,Bagdogra,26.6812,88.32856,10
+74,IXD,Prayagraj Airport,Prayagraj,25.439886,81.734406,8
+75,IXG,Belgaum Airport,Belgaum,15.85928,74.618294,7
+76,IXI,Lilabari Airport,Lilabari,27.296024,94.097733,1
+77,IXJ,Jammu Airport,Jammu,32.68914,74.837379,14
+78,IXK,Keshod Airport,Keshod,21.31706,70.270401,2
+79,IXL,Leh Kushok Bakula Rimpochee Airport,Leh,34.135872,77.546509,5
+80,IXM,Madurai Airport,Madurai,9.834508,78.093369,5
+81,IXP,Pathankot Airport,Pathankot,32.233768,75.634621,0
+82,IXS,Silchar Airport,Silchar,24.91292,92.978737,4
+83,IXT,Pasighat Airport,Pasighat,28.068472,95.334526,3
+84,IXU,Aurangabad Airport,Aurangabad,19.86272,75.398109,5
+85,IXW,Jamshedpur Sonari Airport,Jamshedpur,22.813803,86.169601,2
+86,IXX,Bidar Airport,Bidar,17.908081,77.487144,1
+87,IXY,Kandla Airport,Kandla,23.112711,70.100281,1
+88,IXZ,Port Blair Veer Savarkar International Airport,Port Blair,11.64116,92.729736,8
+89,JDH,Jodhpur Airport,Jodhpur,26.251089,73.048859,7
+90,JGA,Jamnagar Airport,Jamnagar,22.465521,70.01255,5
+91,JGB,Jagdalpur Airport,Jagdalpur,19.066668,82.033333,5
+92,JLG,Jalgaon Airport,Jalgaon,20.961945,75.626663,5
+93,JLR,Jabalpur Airport,Jabalpur,23.177811,80.05204,8
+94,JRG,Jharsuguda Veer Surendra Sai Airport,Jharsuguda,21.913015,84.050301,8
+95,JRH,Jorhat Airport,Jorhat,26.73152,94.175529,3
+96,JSA,Jaisalmer Airport,Jaisalmer,26.888651,70.86496,2
+97,KBK,Kushinagar International Airport,Kushinagar,26.77,83.908058,0
+98,KJB,Kurnool Airport,Kurnool,15.706111,78.160835,3
+99,KLH,Kolhapur Airport,Kolhapur,16.66465,74.289352,5
+100,KNU,Kanpur Airport,Kanpur,26.402779,80.412224,4
+101,KQH,Kishangarh Airport,Kishangarh,26.591726,74.814255,6
+102,KTU,Kota AIrport,Kota,25.160442,75.845116,0
+103,KUU,Kullu Bhuntar Airport,Kullu,31.876699,77.154358,5
+104,LTU,Latur Airport,Latur,18.411871,76.464424,0
+105,LUH,Ludhiana Sahnewal Airport,Ludhiana,30.854679,75.952591,0
+106,MYQ,Mysore Airport,Mysore,12.229991,76.653,2
+107,MZS,Moradabad Airport,Moradabad,28.817505,78.927567,0
+108,NDC,Nanded Airport,Nanded,19.18194,77.318611,8
+109,NMB,Daman Airport,Daman,20.434944,72.843674,0
+110,NNS,Pithoragarh Airport,Pithoragarh,29.593336,80.239418,1
+111,PAB,Bilaspur Airport,Bilaspur,21.988333,82.111115,6
+112,PBD,Porbandar Airport,Porbandar,21.64867,69.657211,1
+113,PGH,Pantnagar Airport,Pantnagar,29.0334,79.47374,1
+114,PNY,Pondicherry Airport,Pondicherry,11.9687,79.810097,2
+115,PXN,Purnea Airport,Purnea,25.760197,87.409203,0
+116,PYB,Jeypore Airport,Jeypore,18.879755,82.552406,2
+117,PYG,Pakyong Airport,Pakyong,27.227777,88.586945,2
+118,RAJ,Rajkot Airport,Rajkot,22.309179,70.779518,0
+119,RDP,Durgapur Kazi Nazrul Islam Airport,Durgapur,23.621389,87.243332,8
+120,REW,Rewa Airport,Rewa,24.502558,81.217705,4
+121,RJA,Rajahmundry Airport,Rajahmundry,17.110359,81.818199,6
+122,RQY,Shivamogga Airport,Shivamogga,13.857514,75.616867,5
+123,RRK,Rourkela Airport,Rourkela,22.256552,84.814903,2
+124,RUP,Rupsi Airport,Rupsi,26.141512,89.907173,2
+125,SAG,Shirdi Airport,Shirdi,19.68861,74.378891,5
+126,SDW,Sindhudurg Airport,Sindhudurg,16.002501,73.531113,3
+127,SHL,Shillong Airport,Shillong,25.704872,91.975983,5
+128,SLV,Shimla Airport,Shimla,31.081667,77.068054,3
+129,SSE,Solapur Airport,Solapur,17.627665,75.934967,2
+130,SWN,Saharanpur Sarsawa Airport,Saharanpur,29.99431,77.429291,0
+131,SXR,Srinagar Airport,Srinagar,33.987129,74.774246,13
+132,SXV,Salem Airport,Salem,11.7833,78.065598,4
+133,TCR,Tuticorin Airport,Tuticorin,8.724167,78.025833,2
+134,TEI,Tezu Airport,Tezu,27.941219,96.134438,4
+135,TEZ,Tezpur Airport,Tezpur,26.709925,92.784569,0
+136,TIR,Tirupati Airport,Tirupati,13.63249,79.543251,9
+137,TRZ,Tiruchirappalli International Airport,Trichy,10.76536,78.709717,4
+138,UDR,Udaipur Maharana Pratap Airport,Udaipur,24.617689,73.896103,8
+139,UKE,Utkela Airport,Utkela,20.097393,83.183151,2
+140,VDY,Vidyanagar Jindal Airport,Vidyanagar,15.174076,76.635162,1
+141,VGA,Vijayawada Airport,Vijayawada,16.53043,80.796837,8
+142,VNS,Varanasi International Airport,Varanasi,25.45208,82.862297,12
+143,VSV,Shravasti Airport,Shravasti,27.499878,82.032845,0
+144,ZER,Ziro Zero Airport,Ziro,27.589252,93.828491,1

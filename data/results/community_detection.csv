@@ -1,0 +1,145 @@
+node_id,iata_code,airport_name,community_id
+1,BLR,Bengaluru Kempegowda International Airport,0
+2,BOM,Mumbai Chhatrapati Shivaji International Airport,0
+4,COK,Cochin International Airport,0
+133,TCR,Tuticorin Airport,0
+132,SXV,Salem Airport,0
+136,TIR,Tirupati Airport,0
+137,TRZ,Tiruchirappalli International Airport,0
+10,HYD,Hyderabad Rajiv Gandhi International Airport,0
+140,VDY,Vidyanagar Jindal Airport,0
+141,VGA,Vijayawada Airport,0
+14,MAA,Chennai International Airport,0
+16,CJB,Coimbatore International Airport,0
+25,TRV,Thiruvananthapuram International Airport,0
+26,VTZ,Visakhapatnam Airport,0
+30,CCJ,Kozhikode Calicut International Airport,0
+31,IXE,Mangaluru International Airport,0
+32,AGR,Agra Airport,0
+33,AGX,Agatti Airport,0
+37,AVR,Amravati Airport,0
+38,AYJ,Ayodhya Airport,0
+41,BEK,Bareilly Airport,0
+43,BHU,Bhavnagar Airport,0
+47,CDP,Kadapa Cuddapah Airport,0
+48,CNN,Kannur International Airport,0
+51,DBR,Darbhanga Airport,0
+53,DGH,Deoghar Airport,0
+60,GBI,Gulbarga Kalaburagi Airport,0
+61,GDB,Gondia Airport,0
+62,GOP,Gorakhpur Airport,0
+63,GWL,Gwalior Airport,0
+64,HBX,Hubli Airport,0
+80,IXM,Madurai Airport,0
+84,IXU,Aurangabad Airport,0
+86,IXX,Bidar Airport,0
+87,IXY,Kandla Airport,0
+88,IXZ,Port Blair Veer Savarkar International Airport,0
+90,JGA,Jamnagar Airport,0
+96,JSA,Jaisalmer Airport,0
+98,KJB,Kurnool Airport,0
+99,KLH,Kolhapur Airport,0
+100,KNU,Kanpur Airport,0
+106,MYQ,Mysore Airport,0
+112,PBD,Porbandar Airport,0
+114,PNY,Pondicherry Airport,0
+116,PYB,Jeypore Airport,0
+121,RJA,Rajahmundry Airport,0
+122,RQY,Shivamogga Airport,0
+125,SAG,Shirdi Airport,0
+126,SDW,Sindhudurg Airport,0
+128,SLV,Shimla Airport,1
+129,SSE,Solapur Airport,1
+131,SXR,Srinagar Airport,1
+5,DEL,Delhi Indira Gandhi International Airport,1
+7,GOI,Goa Dabolim Airport,1
+8,GOX,Goa Manohar International Airport,1
+138,UDR,Udaipur Maharana Pratap Airport,1
+12,PNQ,Pune Airport,1
+13,AMD,Ahmedabad International Airport,1
+17,IDR,Indore Devi Ahilyabai Holkar Airport,1
+18,IXC,Chandigarh Airport,1
+19,IXR,Ranchi Birsa Munda Airport,1
+20,JAI,Jaipur Airport,1
+21,NAG,Nagpur Dr. Babasaheb Ambedkar International Airport,1
+22,PAT,Patna Jay Prakash Narayan International Airport,1
+24,STV,Surat International Airport,1
+27,ATQ,Amritsar International Airport,1
+29,LKO,Lucknow Chaudhary Charan Singh Airport,1
+40,BDQ,Vadodara Airport,1
+42,BHJ,Bhuj Airport,1
+44,BKB,Bikaner Nal Airport,1
+46,BUP,Bathinda Airport,1
+52,DED,Dehradun Jolly Grant Airport,1
+54,DHM,Dharamsala Gaggal Kangra Airport,1
+56,DIU,Diu Airport,1
+68,HSR,Rajkot Hirasar Airport,1
+69,HSS,Hisar Maharaja Agrasen International Airport,1
+71,ISK,Nashik Ozar Airport,1
+75,IXG,Belgaum Airport,1
+77,IXJ,Jammu Airport,1
+78,IXK,Keshod Airport,1
+79,IXL,Leh Kushok Bakula Rimpochee Airport,1
+89,JDH,Jodhpur Airport,1
+92,JLG,Jalgaon Airport,1
+101,KQH,Kishangarh Airport,1
+103,KUU,Kullu Bhuntar Airport,1
+108,NDC,Nanded Airport,1
+110,NNS,Pithoragarh Airport,1
+113,PGH,Pantnagar Airport,1
+65,HGI,Itanagar Donyi Polo Airport,2
+3,CCU,Kolkata Subhas Chandra Bose International Airport,2
+70,IMF,Imphal Airport,2
+134,TEI,Tezu Airport,2
+72,IXA,Agartala Airport,2
+73,IXB,Siliguri Bagdogra Airport,2
+6,GAU,Guwahati International Airport,2
+76,IXI,Lilabari Airport,2
+144,ZER,Ziro Zero Airport,2
+82,IXS,Silchar Airport,2
+83,IXT,Pasighat Airport,2
+119,RDP,Durgapur Kazi Nazrul Islam Airport,2
+95,JRH,Jorhat Airport,2
+36,AJL,Aizawl Lengpui Airport,2
+49,COH,Cooch Behar Airport,2
+117,PYG,Pakyong Airport,2
+55,DIB,Dibrugarh Airport,2
+57,DMU,Dimapur Airport,2
+59,GAY,Gaya Airport,2
+124,RUP,Rupsi Airport,2
+127,SHL,Shillong Airport,2
+66,HJR,Khajuraho Airport,3
+34,AHA,Ambikapur Maa Mahamaya Airport,3
+74,IXD,Prayagraj Airport,3
+139,UKE,Utkela Airport,3
+123,RRK,Rourkela Airport,3
+15,BBI,Bhubaneswar Biju Patnaik International Airport,3
+111,PAB,Bilaspur Airport,3
+85,IXW,Jamshedpur Sonari Airport,3
+23,RPR,Raipur Swami Vivekananda Airport,3
+120,REW,Rewa Airport,3
+58,DPP,Datia Airport,3
+91,JGB,Jagdalpur Airport,3
+28,BHO,Bhopal Raja Bhoj Airport,3
+93,JLR,Jabalpur Airport,3
+94,JRG,Jharsuguda Veer Surendra Sai Airport,3
+9,HDO,Ghaziabad Hindon Airport,4
+35,AIP,Adampur Airport,4
+142,VNS,Varanasi International Airport,4
+11,NMI,Navi Mumbai International Airport,5
+39,AZH,Azamgarh Airport,6
+45,BPM,Begumpet Airport,7
+50,CWK,Chitrakoot Airport,8
+67,HRH,Aligarh Airport,9
+81,IXP,Pathankot Airport,10
+97,KBK,Kushinagar International Airport,11
+102,KTU,Kota AIrport,12
+104,LTU,Latur Airport,13
+105,LUH,Ludhiana Sahnewal Airport,14
+107,MZS,Moradabad Airport,15
+109,NMB,Daman Airport,16
+115,PXN,Purnea Airport,17
+118,RAJ,Rajkot Airport,18
+130,SWN,Saharanpur Sarsawa Airport,19
+135,TEZ,Tezpur Airport,20
+143,VSV,Shravasti Airport,21
